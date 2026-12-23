@@ -1,0 +1,59 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int kaizyou(int n,int r)
+{
+    /*変数の設定*/
+    float x;
+    int i, j, h, N, R, z, Z;
+
+    N=1;
+    z=n-r;
+    R=1;
+    Z=1;
+
+    /*入力*/
+    printf("n=");
+    scanf("%d",&n);
+    printf("r=");
+    scanf("%d",&r);
+
+    /*階乗の計算*/
+    for(i=1;i<=n;i++)
+    {
+        N=N*i;
+    }
+
+    for(j=1;j<=r;j++)
+    {
+        R=R*j;
+    }
+
+    for(h=1;h<=z;h++)
+    {
+        Z=Z*h;
+    }
+
+    /*計算式*/
+    x=N/(R*Z);
+
+    return x;
+
+}
+
+int main()
+{
+    /*変数の設定*/
+    int n,r;
+    float x,y;
+
+    /*関数の実行*/
+    y=kaizyou(n,r);
+
+    /*結果の出力*/
+    printf("ans=");
+    printf("%f\n",y);
+
+    return 0;
+
+}
