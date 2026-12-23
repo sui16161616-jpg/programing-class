@@ -1,0 +1,42 @@
+#include<stdio.h>
+
+int main()
+{
+    //構造体//
+    struct complex
+    {
+        int real;
+        int imaginary;
+    };
+
+    //入力//
+    struct complex A;
+    printf("a=");
+    scanf("%d",&A.real);
+    printf("b=");
+    scanf("%d",&A.imaginary);
+
+    struct complex B;
+    printf("c=");
+    scanf("%d",&B.real);
+    printf("d=");
+    scanf("%d",&B.imaginary);
+
+    //計算//
+    int waR,saR,waI,saI,sekiR,sekiI;
+    waR=A.real+B.real;
+    waI=A.imaginary+B.imaginary;
+    saR=A.real-B.real;
+    saI=A.imaginary-B.imaginary;
+    sekiR=A.real*B.real-A.imaginary*B.imaginary;
+    sekiI=A.real*B.imaginary+A.imaginary*B.real;
+
+
+    //出力//
+    printf("wa:%d+%di\n",waR,waI);
+    printf("sa:%d+%di\n",saR,saI);
+    printf("seki:%d+%di\n",sekiR,sekiI);
+
+    return 0;
+
+}
